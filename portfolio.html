@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | CHAMA EDITING</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6366f1',
+                        secondary: '#ec4899',
+                        dark: '#0f172a',
+                        darker: '#020617',
+                        accent: '#8b5cf6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #020617;
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .portfolio-item {
+            cursor: pointer;
+        }
+
+        .portfolio-overlay {
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(4px);
+        }
+    </style>
+</head>
+
+<body class="antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="flex items-center gap-2 group">
+                        <i data-lucide="zap"
+                            class="w-8 h-8 text-primary group-hover:text-secondary transition-colors duration-300"></i>
+                        <span class="font-bold text-2xl tracking-tighter text-white">CHAMA <span
+                                class="text-primary group-hover:text-secondary transition-colors duration-300">EDITING</span></span>
+                    </a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html"
+                            class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors hover:bg-white/5">Home</a>
+                        <a href="services.html"
+                            class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors hover:bg-white/5">Services</a>
+                        <a href="portfolio.html"
+                            class="text-white bg-white/10 px-3 py-2 rounded-md text-sm font-medium transition-colors">Portfolio</a>
+                        <a href="about.html"
+                            class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors hover:bg-white/5">About</a>
+                        <a href="contact.html"
+                            class="bg-primary hover:bg-secondary text-white px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300 shadow-[0_0_15px_rgba(99,102,241,0.5)] hover:shadow-[0_0_25px_rgba(236,72,153,0.6)] transform hover:-translate-y-0.5">Contact
+                            Us</a>
+                    </div>
+                </div>
+                <!-- Mobile toggle -->
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button"
+                        class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none"
+                        aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-btn">
+                        <span class="sr-only">Open main menu</span>
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden bg-darker/95 backdrop-blur-md border-t border-gray-800" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html"
+                    class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-white/5">Home</a>
+                <a href="services.html"
+                    class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-white/5">Services</a>
+                <a href="portfolio.html"
+                    class="text-white block px-3 py-2 rounded-md text-base font-medium bg-primary/20 border-l-4 border-primary">Portfolio</a>
+                <a href="about.html"
+                    class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-white/5">About</a>
+                <a href="contact.html"
+                    class="text-white block px-3 py-2 rounded-md text-base font-bold bg-gradient-to-r from-primary to-secondary mt-4 text-center shadow-lg">Contact
+                    Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="pt-32 pb-16 px-4 text-center">
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-6 animate-fade-in-up">Selected Works</h1>
+        <p class="text-xl text-gray-400 max-w-2xl mx-auto mb-8 animate-fade-in-up" style="animation-delay: 0.1s;">Browse
+            through our collection of edits, designs, and animations.</p>
+
+        <!-- Filter Tabs -->
+        <div class="flex flex-wrap justify-center gap-4 animate-fade-in-up" style="animation-delay: 0.2s;">
+            <button
+                class="px-6 py-2 rounded-full bg-primary text-white font-medium hover:bg-primary/80 transition-all">All</button>
+            <button
+                class="px-6 py-2 rounded-full bg-dark border border-gray-700 text-gray-300 font-medium hover:bg-white hover:text-darker transition-all">YouTube</button>
+            <button
+                class="px-6 py-2 rounded-full bg-dark border border-gray-700 text-gray-300 font-medium hover:bg-white hover:text-darker transition-all">Shorts/Reels</button>
+            <button
+                class="px-6 py-2 rounded-full bg-dark border border-gray-700 text-gray-300 font-medium hover:bg-white hover:text-darker transition-all">Thumbnails</button>
+        </div>
+    </header>
+
+    <!-- Gallery Grid -->
+    <section class="pb-24 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Item 1 -->
+            <div class="portfolio-item relative group rounded-xl overflow-hidden aspect-video">
+                <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=800"
+                    alt="Work 1"
+                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                <div
+                    class="portfolio-overlay absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-4">
+                    <h3 class="text-2xl font-bold text-white mb-2">Gaming Usage Video</h3>
+                    <p class="text-gray-300 mb-4">Fast paced editing for gaming channel</p>
+                    <button
+                        class="px-4 py-2 bg-white text-darker rounded-lg font-bold hover:bg-gray-200 transition-colors">Watch
+                        Video</button>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="portfolio-item relative group rounded-xl overflow-hidden aspect-[9/16] row-span-2">
+                <img src="https://images.unsplash.com/photo-1621619856624-42fd193a0661?auto=format&fit=crop&q=80&w=600"
+                    alt="Work 2"
+                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                <div
+                    class="portfolio-overlay absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-4">
+                    <h3 class="text-2xl font-bold text-white mb-2">Viral TikTok</h3>
+                    <p class="text-gray-300 mb-4">1M+ Views reached</p>
+                    <button
+                        class="px-4 py-2 bg-white text-darker rounded-lg font-bold hover:bg-gray-200 transition-colors">Watch
+                        Video</button>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="portfolio-item relative group rounded-xl overflow-hidden aspect-video">
+                <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&q=80&w=800"
+                    alt="Work 3"
+                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                <div
+                    class="portfolio-overlay absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-4">
+                    <h3 class="text-2xl font-bold text-white mb-2">Travel Vlog</h3>
+                    <p class="text-gray-300 mb-4">Cinematic color grading</p>
+                    <button
+                        class="px-4 py-2 bg-white text-darker rounded-lg font-bold hover:bg-gray-200 transition-colors">Watch
+                        Video</button>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="portfolio-item relative group rounded-xl overflow-hidden aspect-video">
+                <img src="https://images.unsplash.com/photo-1574717432707-c25c8587d885?auto=format&fit=crop&q=80&w=800"
+                    alt="Work 4"
+                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                <div
+                    class="portfolio-overlay absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-4">
+                    <h3 class="text-2xl font-bold text-white mb-2">Documentary Style</h3>
+                    <p class="text-gray-300 mb-4">Storytelling focus</p>
+                    <button
+                        class="px-4 py-2 bg-white text-darker rounded-lg font-bold hover:bg-gray-200 transition-colors">Watch
+                        Video</button>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="portfolio-item relative group rounded-xl overflow-hidden aspect-square">
+                <img src="https://images.unsplash.com/photo-1626785774573-4b7993143a2d?auto=format&fit=crop&q=80&w=800"
+                    alt="Work 5"
+                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                <div
+                    class="portfolio-overlay absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-4">
+                    <h3 class="text-2xl font-bold text-white mb-2">Brand Identity</h3>
+                    <p class="text-gray-300 mb-4">Logo animation & Graphic design</p>
+                    <button
+                        class="px-4 py-2 bg-white text-darker rounded-lg font-bold hover:bg-gray-200 transition-colors">View
+                        Project</button>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="portfolio-item relative group rounded-xl overflow-hidden aspect-video">
+                <img src="https://images.unsplash.com/photo-1535016120720-40c6874c3b1c?auto=format&fit=crop&q=80&w=800"
+                    alt="Work 6"
+                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                <div
+                    class="portfolio-overlay absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-4">
+                    <h3 class="text-2xl font-bold text-white mb-2">Corporate Ad</h3>
+                    <p class="text-gray-300 mb-4">Clean and professional</p>
+                    <button
+                        class="px-4 py-2 bg-white text-darker rounded-lg font-bold hover:bg-gray-200 transition-colors">Watch
+                        Video</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-16">
+            <button
+                class="px-8 py-4 border border-gray-600 rounded-full text-white hover:bg-white/10 transition-colors font-semibold">Load
+                More Works</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-darker border-t border-gray-800 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-500 text-sm">
+            &copy; 2024 CHAMA EDITING. All rights reserved.
+        </div>
+    </footer>
+    <script> lucide.createIcons(); </script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

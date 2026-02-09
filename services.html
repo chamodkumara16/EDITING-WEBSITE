@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | CHAMA EDITING</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6366f1',
+                        secondary: '#ec4899',
+                        dark: '#0f172a',
+                        darker: '#020617',
+                        accent: '#8b5cf6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #020617;
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+
+<body class="antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="flex items-center gap-2 group">
+                        <i data-lucide="zap"
+                            class="w-8 h-8 text-primary group-hover:text-secondary transition-colors duration-300"></i>
+                        <span class="font-bold text-2xl tracking-tighter text-white">CHAMA <span
+                                class="text-primary group-hover:text-secondary transition-colors duration-300">EDITING</span></span>
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html"
+                            class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors hover:bg-white/5">Home</a>
+                        <a href="services.html"
+                            class="text-white bg-white/10 px-3 py-2 rounded-md text-sm font-medium transition-colors">Services</a>
+                        <a href="portfolio.html"
+                            class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors hover:bg-white/5">Portfolio</a>
+                        <a href="about.html"
+                            class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors hover:bg-white/5">About</a>
+                        <a href="contact.html"
+                            class="bg-primary hover:bg-secondary text-white px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300 shadow-[0_0_15px_rgba(99,102,241,0.5)] hover:shadow-[0_0_25px_rgba(236,72,153,0.6)] transform hover:-translate-y-0.5">Contact
+                            Us</a>
+                    </div>
+                </div>
+                <!-- Mobile toggle (same as index) -->
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button"
+                        class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none"
+                        aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-btn">
+                        <span class="sr-only">Open main menu</span>
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden bg-darker/95 backdrop-blur-md border-t border-gray-800" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html"
+                    class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-white/5">Home</a>
+                <a href="services.html"
+                    class="text-white block px-3 py-2 rounded-md text-base font-medium bg-primary/20 border-l-4 border-primary">Services</a>
+                <a href="portfolio.html"
+                    class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-white/5">Portfolio</a>
+                <a href="about.html"
+                    class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-white/5">About</a>
+                <a href="contact.html"
+                    class="text-white block px-3 py-2 rounded-md text-base font-bold bg-gradient-to-r from-primary to-secondary mt-4 text-center shadow-lg">Contact
+                    Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-gradient-to-br from-darker to-dark py-32 px-4 relative overflow-hidden">
+        <div class="absolute inset-0 bg-hero-pattern opacity-10"></div>
+        <div class="max-w-7xl mx-auto text-center relative z-10">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 animate-fade-in-up">Premium Services</h1>
+            <p class="text-xl text-gray-400 max-w-2xl mx-auto animate-fade-in-up" style="animation-delay: 0.1s;">
+                High-end editing solutions tailored for content creators, businesses, and influencers.</p>
+        </div>
+    </header>
+
+    <!-- Services Grid -->
+    <section class="py-20 bg-darker">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                <!-- Service 1 -->
+                <div
+                    class="bg-dark p-8 rounded-2xl border border-gray-800 hover:border-primary transition-all duration-300 hover:-translate-y-2 group">
+                    <div
+                        class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors">
+                        <i data-lucide="youtube" class="w-8 h-8 text-primary"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-white">YouTube Editing</h3>
+                    <ul class="space-y-3 text-gray-400 mb-8">
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-500 mr-2"></i>
+                            Fast Paced Cuts</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-500 mr-2"></i>
+                            Engaging Sound Design</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-500 mr-2"></i>
+                            Custom Animations</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-500 mr-2"></i>
+                            Color Correction</li>
+                    </ul>
+                    <a href="contact.html"
+                        class="block w-full py-3 text-center border border-gray-600 rounded-lg text-white hover:bg-white hover:text-darker transition-all font-semibold">Get
+                        Quote</a>
+                </div>
+
+                <!-- Service 2 -->
+                <div
+                    class="bg-dark p-8 rounded-2xl border border-gray-800 hover:border-secondary transition-all duration-300 hover:-translate-y-2 group shadow-lg shadow-secondary/5 relative">
+                    <!-- Popular Tag -->
+                    <span
+                        class="absolute top-0 right-0 bg-secondary text-white text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-lg">POPULAR</span>
+                    <div
+                        class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-secondary/20 transition-colors">
+                        <i data-lucide="video" class="w-8 h-8 text-secondary"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-white">Short Form Content</h3>
+                    <ul class="space-y-3 text-gray-400 mb-8">
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-500 mr-2"></i>
+                            TikTok / Reels / Shorts</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-500 mr-2"></i>
+                            Dynamic Captions</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-500 mr-2"></i>
+                            Trendy Transitions</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-500 mr-2"></i>
+                            Viral Formatting</li>
+                    </ul>
+                    <a href="contact.html"
+                        class="block w-full py-3 text-center bg-secondary hover:bg-secondary/90 text-white rounded-lg transition-all font-bold shadow-lg shadow-secondary/25">Get
+                        Started</a>
+                </div>
+
+                <!-- Service 3 -->
+                <div
+                    class="bg-dark p-8 rounded-2xl border border-gray-800 hover:border-accent transition-all duration-300 hover:-translate-y-2 group">
+                    <div
+                        class="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-accent/20 transition-colors">
+                        <i data-lucide="image" class="w-8 h-8 text-accent"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-white">Thumbnail Design</h3>
+                    <ul class="space-y-3 text-gray-400 mb-8">
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-500 mr-2"></i>
+                            High CTR Concepts</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-500 mr-2"></i>
+                            Photo Manipulation</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-500 mr-2"></i>
+                            Vibrant Color Grading</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-500 mr-2"></i> 3D
+                            Text Effects</li>
+                    </ul>
+                    <a href="contact.html"
+                        class="block w-full py-3 text-center border border-gray-600 rounded-lg text-white hover:bg-white hover:text-darker transition-all font-semibold">Get
+                        Quote</a>
+                </div>
+            </div>
+
+            <!-- Additional Services List -->
+            <div class="mt-20">
+                <h3 class="text-3xl font-bold text-center mb-12">More Capabilities</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                    <div class="p-6 bg-dark/50 rounded-xl hover:bg-dark transition-colors">
+                        <i data-lucide="music" class="w-10 h-10 text-gray-400 mx-auto mb-3"></i>
+                        <h4 class="font-semibold">Sound Design</h4>
+                    </div>
+                    <div class="p-6 bg-dark/50 rounded-xl hover:bg-dark transition-colors">
+                        <i data-lucide="type" class="w-10 h-10 text-gray-400 mx-auto mb-3"></i>
+                        <h4 class="font-semibold">Subtitles/CC</h4>
+                    </div>
+                    <div class="p-6 bg-dark/50 rounded-xl hover:bg-dark transition-colors">
+                        <i data-lucide="film" class="w-10 h-10 text-gray-400 mx-auto mb-3"></i>
+                        <h4 class="font-semibold">Color Grading</h4>
+                    </div>
+                    <div class="p-6 bg-dark/50 rounded-xl hover:bg-dark transition-colors">
+                        <i data-lucide="monitor" class="w-10 h-10 text-gray-400 mx-auto mb-3"></i>
+                        <h4 class="font-semibold">VFX</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-darker border-t border-gray-800 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-500 text-sm">
+            &copy; 2024 CHAMA EDITING. All rights reserved.
+        </div>
+    </footer>
+    <script> lucide.createIcons(); </script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
